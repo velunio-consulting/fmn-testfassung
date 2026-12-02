@@ -1,0 +1,15 @@
+/* Gemeinsame Gestaltung für Impressum und Datenschutz */
+@font-face{font-family:'Hanken Grotesk';font-weight:400 600;font-display:swap;src:url(fonts/HankenGrotesk-normal.woff2) format('woff2')}
+@font-face{font-family:'Literata';font-weight:300 400;font-display:swap;src:url(fonts/Literata-normal.woff2) format('woff2')}
+:root{--moos:#2E4636;--nebel:#E8ECE3;--tinte:#1C2620;--text:#34403A;--text-leise:#5F6B64;--gold:#B38A3E;--linie:rgba(46,70,54,.18)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nebel);color:var(--text);font:400 17px/1.65 "Hanken Grotesk",system-ui,sans-serif}
+.kopf{border-bottom:1px solid var(--linie);padding:24px clamp(16px,4vw,48px)}
+.zurück{color:var(--moos);font-weight:600;text-decoration:none}
+.zurück:hover{text-decoration:underline}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px;border-radius:4px}
+main{max-width:46em;margin:0 auto;padding:clamp(40px,8vw,96px) clamp(16px,4vw,48px)}
+h1{font:300 clamp(36px,5vw,52px)/1.1 Literata,Georgia,serif;color:var(--tinte);margin:0 0 24px}
+h2{font:400 21px/1.3 Literata,Georgia,serif;color:var(--tinte);margin:40px 0 8px}
+.hinweis{color:var(--text-leise);font-size:15.5px;border-left:2px solid var(--gold);padding-left:16px}
+.ph{background:rgba(179,138,62,.18);border-radius:4px;padding:0 .25em;color:#6d521f;-webkit-box-decoration-break:clone;box-decoration-break:clone}
